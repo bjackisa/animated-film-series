@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+video/film/output/render.log
+video/preview/server.log
+video/film/output/_seg*.mp4
+video/film/output/_concat.txt
+video/film/output/_mix.f32
+video/film/output/still_*.png
+video/film/output/mix.wav
+video/film/output/rebecca_silent.mp4
+video/film/output/rebecca_voiced.mp4
+.openhands/
+video/film/output/rebecca.mp4
+video/film/output/storyboard.png
+video/film/output/*.png
+video/film/output/*.srt
