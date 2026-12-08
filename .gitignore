@@ -14,3 +14,5 @@ video/film/output/rebecca.mp4
 video/film/output/storyboard.png
 video/film/output/*.png
 video/film/output/*.srt
+video/film/output/*.log
+video/film/output/assets/
