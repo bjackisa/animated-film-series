@@ -3,7 +3,7 @@
 A twenty-minute cut-paper silhouette film from Genesis 24 — written, drawn, animated and
 scored entirely in code. No footage, no stock, no generative models.
 
-**Watch:** https://work-1-ddbuxsvrcgrbqclz.prod-runtime.all-hands.dev/preview/
+**Watch:** https://work-1-xqanerjlrwjigwzi.prod-runtime.all-hands.dev/preview/
 
 ```
 video/
@@ -20,6 +20,7 @@ video/
     render.py          parallel renderer (frame-exact chunks + lossless concat) + mux
     add_audio.sh       lay a recorded voice-over over the finished soundtrack
     script.md          screenplay: every shot with timecode, staging and VO line
+    narration_cell_bible_s2e1.md   host narration: Cell Bible Series S2E1
     output/            rebecca.mp4, mix.wav, rebecca.srt, storyboard, assets/
   preview/index.html   the page linked above
 ```
@@ -39,6 +40,13 @@ python3 film/render.py --range 0 30 --ss 1 # quick segment
 Rendering is split into frame-exact chunks and run in parallel, then concatenated
 losslessly, so a 20-minute 1080p film finishes in about half an hour on four cores
 instead of two hours.
+
+## Cell Bible Series — Season II, Episode 1
+
+`video/film/narration_cell_bible_s2e1.md` is the 20-minute host script for Barack:
+timecoded to the shot list, with the humour, the typology (Isaac as Christ, Rebecca as
+the bride, the unnamed servant as the Holy Spirit), the silence map and the cell-group
+questions.
 
 ## Add your voice
 
